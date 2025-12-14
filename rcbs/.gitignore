@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv
+venv/
+
+# Logs
+*.log
+logs/
+log/
+
+# rclone sensitive data
+data/rclone.conf
+data/*secret*
+data/*key*
+data/buckets-config.json
+data/rcbs-config.json
+
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# systemd / runtime
+*.pid
+*.lock
+
+# temp
+tmp/
+.cache/

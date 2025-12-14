@@ -1,0 +1,20 @@
+{
+    "env": "prod",
+    "paths": {
+      "log_dir": "/var/log/rcbs",
+      "bin_dir": "./bin",
+      "data_dir": "./data"
+    },
+    "healthcheck": {
+      "interval_seconds": 60,
+      "restart_after_fail": true
+    },
+    "restart_window": {
+      "hour": 4
+    },
+    "wrappers": {
+      "mount": "mount.sh",
+      "umount": "umount.sh"
+    }
+  }
+  

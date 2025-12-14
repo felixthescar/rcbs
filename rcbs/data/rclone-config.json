@@ -1,0 +1,19 @@
+{
+    "mount_flags": {
+      "allow_other": true,
+      "allow_non_empty": true,
+      "dir_cache_time": "72h",
+      "poll_interval": "1m",
+      "vfs_cache_mode": "full",
+      "vfs_cache_max_size": "10G",
+      "vfs_cache_max_age": "24h",
+      "vfs_read_chunk_size": "128M",
+      "vfs_read_chunk_size_limit": "1G",
+      "buffer_size": "32M",
+      "timeout": "1m",
+      "retries": 5,
+      "low_level_retries": 10,
+      "log_level": "INFO"
+    }
+  }
+  

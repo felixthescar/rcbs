@@ -1,0 +1,31 @@
+{
+    "example-bucket": {
+      "rclone_profile": "flashblade",
+      "bucket": "example-bucket",
+      "mount_path": "/mnt/example",
+      "env": {
+        "test": true,
+        "prod": true
+      },
+      "enabled": {
+        "test": true,
+        "prod": true
+      }
+    }
+  }
+  {
+    "example-bucket": {
+      "rclone_profile": "flashblade",
+      "bucket": "example-bucket",
+      "mount_path": "/mnt/example",
+      "env": {
+        "test": true,
+        "prod": true
+      },
+      "enabled": {
+        "test": true,
+        "prod": true
+      }
+    }
+  }
+    
