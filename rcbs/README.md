@@ -14,3 +14,23 @@ rclone-backed S3 buckets as user services.
 
 ## Project Layout
 
+bin/ # shell wrappers
+data/ # configuration
+rcbs/ # python logic
+deployment/ # systemd units
+rcbs.py # entrypoint
+
+
+## Quick Start
+
+```bash
+git clone https://github.com/you/rcbs.git
+cd rcbs
+
+cp data/*.example data/
+vim data/buckets-config.json
+vim data/rcbs-config.json
+vim data/rclone.conf
+
+python3 rcbs.py
+```
